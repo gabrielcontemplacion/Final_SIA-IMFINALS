@@ -1,0 +1,22 @@
+{
+  "name": "contemplacion-mchill-movie-api",
+  "version": "3.0.0",
+  "description": "Contemplacion MCHILL Movie API - REST API (SIA Final Project) sharing the Firestore database of the MCHILL website.",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js",
+    "dev": "node --watch server.js",
+    "test:firestore": "node testFirestore.js",
+    "set-owner": "node scripts/setOwner.js"
+  },
+  "keywords": [],
+  "author": "Contemplacion",
+  "license": "ISC",
+  "type": "commonjs",
+  "dependencies": {
+    "cors": "^2.8.6",
+    "dotenv": "^18.0.10",
+    "express": "^5.3.0",
+    "firebase-admin": "^14.5.1"
+  }
+}
